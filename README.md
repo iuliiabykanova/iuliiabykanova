@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Iuliia 👋
 
-<!--
-**iuliiabykanova/iuliiabykanova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Frontend Engineer focused on micro-frontend architecture: React, TypeScript,
+Module Federation, Webpack and Vite. I build developer platforms and tools for
+marketplace vendors.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[integrations-hub](https://github.com/iuliiabykanova/integrations-hub)**: a micro-frontend
+reference architecture with a runtime remote registry, one-command rollbacks, isolated Redux
+state, typed events between remotes and resilient loading. Includes ADRs, measurements and a
+[live demo](https://integrations-hub.iuliiabykanova.workers.dev/developer).
+
+## Stack
+
+React · TypeScript · Redux Toolkit · Module Federation · Webpack · Vite · Node.js · Nginx · Docker · Playwright
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/iuliia-bykanova/) · Open to remote senior frontend roles and contract work
