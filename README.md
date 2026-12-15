@@ -9,7 +9,7 @@ marketplace vendors.
 **[integrations-hub](https://github.com/iuliiabykanova/integrations-hub)**: a micro-frontend
 reference architecture with a runtime remote registry, one-command rollbacks, isolated Redux
 state, typed events between remotes and resilient loading. Includes ADRs, measurements and a
-[live demo](https://integrations-hub.iuliiabykanova.workers.dev/developer). Shared singletons make remote routes ~25 % lighter; early registry requests cut LCP by ~240 ms.
+[live demo](https://integrations-hub.iuliiabykanova.workers.dev). Shared singletons make remote routes ~25 % lighter; early registry requests cut LCP by ~240 ms.
 
 ## Stack
 
