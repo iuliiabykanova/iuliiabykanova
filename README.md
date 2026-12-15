@@ -1,4 +1,4 @@
-# Hi, I'm Iuliia 👋
+# Hi, I'm Iuliia Bykanova 👋
 
 Senior Frontend Engineer focused on micro-frontend architecture: React, TypeScript,
 Module Federation, Webpack and Vite. I build developer platforms and tools for
